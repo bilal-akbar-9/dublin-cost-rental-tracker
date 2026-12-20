@@ -1,0 +1,57 @@
+# Settings for the tracker. Edit on GitHub (pencil icon) and commit; the next run uses them.
+
+# Your GitHub username. Alert issues @mention you, so GitHub emails you about them.
+github_user: bilal-akbar-9
+
+# Public address of the tracker page (GitHub Pages).
+site_url: https://bilal-akbar-9.github.io/dublin-cost-rental-tracker/
+
+# Alerts are raised for schemes in these counties...
+alert_counties: [Dublin, Kildare, Meath, Wicklow]
+
+# ...and the page highlights schemes within this door-to-door time of NCI (Mayor Square).
+commute:
+  max_minutes: 45
+
+# Areas you'd rather avoid. Schemes whose name or address mentions one are flagged
+# (and hidden on the page unless you untick "Hide avoid areas"). Alerts still come,
+# marked with a warning, so you never miss something by mistake.
+avoid_areas:
+  - Finglas
+  - Ballymun
+  - Cabra
+  - Coolock
+  - Darndale
+  - Priorswood
+  - Kilmore
+  - East Wall
+  - Inchicore
+  - Rialto
+  - Ballyfermot
+  - Cherry Orchard
+  - Drimnagh
+  - Crumlin
+  - Bluebell
+
+# Optional: hide schemes whose cheapest home costs more than this a month (null = no limit).
+max_rent: null
+
+# Remind you (as a comment on the scheme's issue) this many hours before applications close.
+closing_reminder_hours: 48
+
+news:
+  # Google News search used for early warnings and announcements.
+  query: '"cost rental" (Dublin OR Fingal OR "Dún Laoghaire" OR Clúid OR Tuath OR "Land Development Agency" OR Respond OR Oaklee) when:30d'
+  # Open an issue when new announcement-style headlines appear.
+  alert: true
+
+# Sources to check. Set one to false to switch it off.
+sources:
+  portal: true    # newstarterhomes.ie, the Housing Agency portal (main source)
+  cluid: true
+  respond: true
+  circle: true
+  oaklee: true
+  tuath: true     # usually blocks automated visitors; covered through the portal
+  lda: true       # usually blocks automated visitors; covered through the portal
+  news: true

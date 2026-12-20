@@ -1,0 +1,88 @@
+# Cost rental schemes that are being built or planned but have not opened for applications.
+# Curated by hand from official announcements and news; the tracker shows these on the page
+# and you can add more. Facts checked on 20 Dec 2026.
+
+- name: Clongriffin Central, phase 1
+  provider: Land Development Agency
+  area: Clongriffin, Dublin 13
+  homes: 408 cost rental and social apartments
+  expected: First homes planned for early 2027; still under construction in Sept 2026
+  transport: Beside Clongriffin DART (about 17 min in the train to Connolly)
+  how_to_get_ready: Create an LDA account at lda.ie so you can apply as soon as it opens
+  links:
+    - https://lda.ie/news/land-development-agency-starts-construction-on-over-400-new-homes-in-clongriffin
+    - https://www.oireachtas.ie/en/debates/question/2026-09-07/section/1290/
+    - https://lda.ie/projects/clongriffin
+
+- name: Montpelier, phase 2 (Montpelier House)
+  provider: Tuath Housing
+  area: Dublin 7 (former O'Devaney Gardens, by Stoneybatter)
+  homes: 189 cost rental homes
+  expected: Due for completion in 2027 (block topped out June 2026)
+  transport: Luas Red Line (Museum) straight to the Mayor Square - NCI stop
+  how_to_get_ready: Pre-register on Tuath's Montpelier cost rental page. At least 25% of homes are kept for people with a local connection.
+  links:
+    - https://www.dublincity.ie/ga/node/18153
+    - https://tuathhousing.ie/cost-rental/
+
+- name: Holybanks, Swords
+  provider: Land Development Agency with Cairn
+  area: Swords, Co. Dublin (north of the town centre)
+  homes: 412 cost rental apartments (194 one-bed, 218 two-bed)
+  expected: First homes in Q2 to Q3 2027, the rest in 2028
+  transport: No rail; Swords Express and Dublin Bus to the city
+  how_to_get_ready: Create an LDA account at lda.ie
+  links:
+    - https://extra.ie/2026/12/16/news/irish-news/below-market-apartments-dublin
+    - https://newsforagent.com/news/2026-12-16/cairn-homes-lda-swords-cost-rental
+
+- name: Woodbrook, Shankill
+  provider: Land Development Agency
+  area: Shankill, Dublin 18
+  homes: 328 cost rental apartments
+  expected: Completion early 2027. The first application window closed in Oct 2026; watch for re-lets.
+  transport: Beside Woodbrook DART (about 44 min in the train to Connolly)
+  how_to_get_ready: LDA account at lda.ie
+  links:
+    - https://www.thejournal.ie/cost-rental-apartments-shankill-woodbrook-application-open-land-development-agency-7195205-Oct2026/
+
+- name: Clongriffin / Stapolin Square, workstream 2
+  provider: Land Development Agency
+  area: Clongriffin, Dublin 13
+  homes: 279 apartments including cost rental and social
+  expected: Construction slated to start in Q2 2026
+  transport: Near Clongriffin DART
+  how_to_get_ready: LDA account at lda.ie
+  links:
+    - https://www.dublininquirer.com/lda-details-revised-plans-for-nearly-2-000-homes-near-clongriffin-dart-station/
+
+- name: Dún Brí (former Central Mental Hospital), phase 1
+  provider: Land Development Agency with Dún Laoghaire-Rathdown County Council
+  area: Dundrum, Dublin 14
+  homes: 753 affordable and cost rental homes plus 181 social homes (whole site)
+  expected: First homes by the end of 2028
+  transport: Luas Green Line (Windy Arbour / Dundrum)
+  how_to_get_ready: LDA account at lda.ie
+  links:
+    - https://lda.ie/projects/d%C3%BAn-br%C3%AD-dundrum
+    - https://www.irishtimes.com/business/2026/03/10/first-homes-at-former-central-mental-hospital-in-dundrum-expected-to-be-completed-by-late-2028/
+
+- name: Oscar Traynor Woods, later phases
+  provider: Clúid Housing with Dublin City Council
+  area: Coolock Lane, Dublin 17
+  homes: 340 cost rental homes in total, released in phases
+  expected: Phases released through 2026 and into 2027
+  transport: Bus only
+  how_to_get_ready: Clúid cost rental alerts at cluid.ie/cost-rental (choose Dublin)
+  links:
+    - https://www.dublincity.ie/news/applications-open-cost-rental-homes-dublins-oscar-traynor-woods
+
+- name: Cornelscourt
+  provider: Tuath Housing with Ardstone
+  area: Cornelscourt, Dublin 18
+  homes: 169 cost rental apartments (351 homes in total)
+  expected: Construction from Jan 2027, completion targeted Q2 2029
+  transport: Bus; Luas Green Line about 2 km away
+  how_to_get_ready: Tuath cost rental page
+  links:
+    - https://www.propertyweek.com/news/ardstone-forward-funds-tuaths-e157m-dublin-residential-scheme

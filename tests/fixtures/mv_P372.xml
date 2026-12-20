@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfObjTrainMovements xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://api.irishrail.ie/realtime/">
+  <objTrainMovements>
+    <TrainCode>P372 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>M3WAY</LocationCode>
+    <LocationFullName>M3 Parkway</LocationFullName>
+    <LocationOrder>1</LocationOrder>
+    <LocationType>O</LocationType>
+    <TrainOrigin>M3 Parkway</TrainOrigin>
+    <TrainDestination>Clonsilla</TrainDestination>
+    <ScheduledArrival>00:00:00</ScheduledArrival>
+    <ScheduledDeparture>11:40:00</ScheduledDeparture>
+    <ExpectedArrival>00:00:00</ExpectedArrival>
+    <ExpectedDeparture>11:40:00</ExpectedDeparture>
+    <Arrival>11:33:00</Arrival>
+    <Departure>11:41:54</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P372 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>DBYNE</LocationCode>
+    <LocationFullName>Dunboyne</LocationFullName>
+    <LocationOrder>2</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>M3 Parkway</TrainOrigin>
+    <TrainDestination>Clonsilla</TrainDestination>
+    <ScheduledArrival>11:43:00</ScheduledArrival>
+    <ScheduledDeparture>11:43:30</ScheduledDeparture>
+    <ExpectedArrival>11:44:54</ExpectedArrival>
+    <ExpectedDeparture>11:43:48</ExpectedDeparture>
+    <Arrival>11:43:18</Arrival>
+    <Departure>11:44:54</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P372 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>HAFLD</LocationCode>
+    <LocationFullName>Hansfield</LocationFullName>
+    <LocationOrder>3</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>M3 Parkway</TrainOrigin>
+    <TrainDestination>Clonsilla</TrainDestination>
+    <ScheduledArrival>11:47:30</ScheduledArrival>
+    <ScheduledDeparture>11:48:00</ScheduledDeparture>
+    <ExpectedArrival>11:48:54</ExpectedArrival>
+    <ExpectedDeparture>11:48:12</ExpectedDeparture>
+    <Arrival>11:47:42</Arrival>
+    <Departure>11:49:42</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P372 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>CLSLJ</LocationCode>
+    <LocationFullName>Clonsilla Junction</LocationFullName>
+    <LocationOrder>4</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>M3 Parkway</TrainOrigin>
+    <TrainDestination>Clonsilla</TrainDestination>
+    <ScheduledArrival>11:49:30</ScheduledArrival>
+    <ScheduledDeparture>11:49:30</ScheduledDeparture>
+    <ExpectedArrival>11:51:12</ExpectedArrival>
+    <ExpectedDeparture>11:51:12</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>P372 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>CLSLA</LocationCode>
+    <LocationFullName>Clonsilla</LocationFullName>
+    <LocationOrder>5</LocationOrder>
+    <LocationType>D</LocationType>
+    <TrainOrigin>M3 Parkway</TrainOrigin>
+    <TrainDestination>Clonsilla</TrainDestination>
+    <ScheduledArrival>11:52:00</ScheduledArrival>
+    <ScheduledDeparture>00:00:00</ScheduledDeparture>
+    <ExpectedArrival>11:53:42</ExpectedArrival>
+    <ExpectedDeparture>00:00:00</ExpectedDeparture>
+    <Arrival>11:50:54</Arrival>
+    <Departure />
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart />
+    <StopType>C</StopType>
+  </objTrainMovements>
+</ArrayOfObjTrainMovements>

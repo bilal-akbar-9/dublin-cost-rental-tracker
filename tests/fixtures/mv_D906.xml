@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfObjTrainMovements xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://api.irishrail.ie/realtime/">
+  <objTrainMovements>
+    <TrainCode>D906 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>CNLLY</LocationCode>
+    <LocationFullName>Dublin Connolly</LocationFullName>
+    <LocationOrder>1</LocationOrder>
+    <LocationType>O</LocationType>
+    <TrainOrigin>Dublin Connolly</TrainOrigin>
+    <TrainDestination>Maynooth</TrainDestination>
+    <ScheduledArrival>00:00:00</ScheduledArrival>
+    <ScheduledDeparture>11:47:00</ScheduledDeparture>
+    <ExpectedArrival>00:00:00</ExpectedArrival>
+    <ExpectedDeparture>11:47:00</ExpectedDeparture>
+    <Arrival>11:24:30</Arrival>
+    <Departure>11:47:18</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>D906 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>OSSRY</LocationCode>
+    <LocationFullName />
+    <LocationOrder>2</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Connolly</TrainOrigin>
+    <TrainDestination>Maynooth</TrainDestination>
+    <ScheduledArrival>11:47:30</ScheduledArrival>
+    <ScheduledDeparture>11:47:30</ScheduledDeparture>
+    <ExpectedArrival>11:47:48</ExpectedArrival>
+    <ExpectedDeparture>11:47:36</ExpectedDeparture>
+    <Arrival>11:47:36</Arrival>
+    <Departure>11:48:00</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>D906 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>NSJCT</LocationCode>
+    <LocationFullName>North Strand Junction</LocationFullName>
+    <LocationOrder>3</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Connolly</TrainOrigin>
+    <TrainDestination>Maynooth</TrainDestination>
+    <ScheduledArrival>11:48:30</ScheduledArrival>
+    <ScheduledDeparture>11:48:30</ScheduledDeparture>
+    <ExpectedArrival>11:49:00</ExpectedArrival>
+    <ExpectedDeparture>11:48:42</ExpectedDeparture>
+    <Arrival>11:48:42</Arrival>
+    <Departure>11:48:54</Departure>
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart>1</AutoDepart>
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>D906 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>DCDRA</LocationCode>
+    <LocationFullName>Drumcondra</LocationFullName>
+    <LocationOrder>4</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Dublin Connolly</TrainOrigin>
+    <TrainDestination>Maynooth</TrainDestination>
+    <ScheduledArrival>11:51:00</ScheduledArrival>
+    <ScheduledDeparture>11:51:30</ScheduledDeparture>
+    <ExpectedArrival>11:51:24</ExpectedArrival>
+    <ExpectedDeparture>11:52:00</ExpectedDeparture>
+    <Arrival>11:51:30</Arrival>
+    <Departure />
+    <AutoArrival>1</AutoArrival>
+    <AutoDepart />
+    <StopType>C</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>D906 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>GLASJ</LocationCode>
+    <LocationFullName>Glasnevin Junction</LocationFullName>
+    <LocationOrder>5</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Connolly</TrainOrigin>
+    <TrainDestination>Maynooth</TrainDestination>
+    <ScheduledArrival>11:53:00</ScheduledArrival>
+    <ScheduledDeparture>11:53:00</ScheduledDeparture>
+    <ExpectedArrival>11:53:30</ExpectedArrival>
+    <ExpectedDeparture>11:53:30</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>D906 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>BBRDG</LocationCode>
+    <LocationFullName>Broombridge</LocationFullName>
+    <LocationOrder>6</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Dublin Connolly</TrainOrigin>
+    <TrainDestination>Maynooth</TrainDestination>
+    <ScheduledArrival>11:56:00</ScheduledArrival>
+    <ScheduledDeparture>11:56:30</ScheduledDeparture>
+    <ExpectedArrival>11:56:30</ExpectedArrival>
+    <ExpectedDeparture>11:57:00</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>N</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>D906 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>PELTN</LocationCode>
+    <LocationFullName>Pelletstown</LocationFullName>
+    <LocationOrder>7</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Dublin Connolly</TrainOrigin>
+    <TrainDestination>Maynooth</TrainDestination>
+    <ScheduledArrival>11:58:00</ScheduledArrival>
+    <ScheduledDeparture>11:58:30</ScheduledDeparture>
+    <ExpectedArrival>11:58:30</ExpectedArrival>
+    <ExpectedDeparture>11:59:00</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>D906 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>ASHTN</LocationCode>
+    <LocationFullName>Ashtown</LocationFullName>
+    <LocationOrder>8</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Dublin Connolly</TrainOrigin>
+    <TrainDestination>Maynooth</TrainDestination>
+    <ScheduledArrival>12:00:00</ScheduledArrival>
+    <ScheduledDeparture>12:00:30</ScheduledDeparture>
+    <ExpectedArrival>12:00:30</ExpectedArrival>
+    <ExpectedDeparture>12:01:00</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>D906 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>PHNPK</LocationCode>
+    <LocationFullName>Navan Road Parkway</LocationFullName>
+    <LocationOrder>9</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Dublin Connolly</TrainOrigin>
+    <TrainDestination>Maynooth</TrainDestination>
+    <ScheduledArrival>12:02:30</ScheduledArrival>
+    <ScheduledDeparture>12:03:00</ScheduledDeparture>
+    <ExpectedArrival>12:03:00</ExpectedArrival>
+    <ExpectedDeparture>12:03:30</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>D906 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>CNOCK</LocationCode>
+    <LocationFullName>Castleknock</LocationFullName>
+    <LocationOrder>10</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Dublin Connolly</TrainOrigin>
+    <TrainDestination>Maynooth</TrainDestination>
+    <ScheduledArrival>12:05:30</ScheduledArrival>
+    <ScheduledDeparture>12:06:00</ScheduledDeparture>
+    <ExpectedArrival>12:06:00</ExpectedArrival>
+    <ExpectedDeparture>12:06:30</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>D906 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>CMINE</LocationCode>
+    <LocationFullName>Coolmine</LocationFullName>
+    <LocationOrder>11</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Dublin Connolly</TrainOrigin>
+    <TrainDestination>Maynooth</TrainDestination>
+    <ScheduledArrival>12:08:30</ScheduledArrival>
+    <ScheduledDeparture>12:09:00</ScheduledDeparture>
+    <ExpectedArrival>12:09:00</ExpectedArrival>
+    <ExpectedDeparture>12:09:30</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>D906 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>CLSLA</LocationCode>
+    <LocationFullName>Clonsilla</LocationFullName>
+    <LocationOrder>12</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Dublin Connolly</TrainOrigin>
+    <TrainDestination>Maynooth</TrainDestination>
+    <ScheduledArrival>12:12:30</ScheduledArrival>
+    <ScheduledDeparture>12:13:00</ScheduledDeparture>
+    <ExpectedArrival>12:13:00</ExpectedArrival>
+    <ExpectedDeparture>12:13:30</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>D906 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>CLSLJ</LocationCode>
+    <LocationFullName>Clonsilla Junction</LocationFullName>
+    <LocationOrder>13</LocationOrder>
+    <LocationType>T</LocationType>
+    <TrainOrigin>Dublin Connolly</TrainOrigin>
+    <TrainDestination>Maynooth</TrainDestination>
+    <ScheduledArrival>12:14:00</ScheduledArrival>
+    <ScheduledDeparture>12:14:00</ScheduledDeparture>
+    <ExpectedArrival>12:14:30</ExpectedArrival>
+    <ExpectedDeparture>12:14:30</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>D906 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>LXCON</LocationCode>
+    <LocationFullName>Leixlip (Confey)</LocationFullName>
+    <LocationOrder>14</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Dublin Connolly</TrainOrigin>
+    <TrainDestination>Maynooth</TrainDestination>
+    <ScheduledArrival>12:18:00</ScheduledArrival>
+    <ScheduledDeparture>12:18:30</ScheduledDeparture>
+    <ExpectedArrival>12:18:30</ExpectedArrival>
+    <ExpectedDeparture>12:19:00</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>D906 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>LXLSA</LocationCode>
+    <LocationFullName>Leixlip (Louisa Bridge)</LocationFullName>
+    <LocationOrder>15</LocationOrder>
+    <LocationType>S</LocationType>
+    <TrainOrigin>Dublin Connolly</TrainOrigin>
+    <TrainDestination>Maynooth</TrainDestination>
+    <ScheduledArrival>12:20:30</ScheduledArrival>
+    <ScheduledDeparture>12:21:00</ScheduledDeparture>
+    <ExpectedArrival>12:21:00</ExpectedArrival>
+    <ExpectedDeparture>12:21:30</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+  <objTrainMovements>
+    <TrainCode>D906 </TrainCode>
+    <TrainDate>20 Dec 2026</TrainDate>
+    <LocationCode>MYNTH</LocationCode>
+    <LocationFullName>Maynooth</LocationFullName>
+    <LocationOrder>16</LocationOrder>
+    <LocationType>D</LocationType>
+    <TrainOrigin>Dublin Connolly</TrainOrigin>
+    <TrainDestination>Maynooth</TrainDestination>
+    <ScheduledArrival>12:30:00</ScheduledArrival>
+    <ScheduledDeparture>00:00:00</ScheduledDeparture>
+    <ExpectedArrival>12:30:24</ExpectedArrival>
+    <ExpectedDeparture>00:00:00</ExpectedDeparture>
+    <Arrival />
+    <Departure />
+    <AutoArrival />
+    <AutoDepart />
+    <StopType>-</StopType>
+  </objTrainMovements>
+</ArrayOfObjTrainMovements>
