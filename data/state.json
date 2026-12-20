@@ -3584,7 +3584,7 @@
    "county": "Dublin",
    "first_seen": "2026-12-20T13:05+00:00",
    "id": "portal:ballynak",
-   "last_changed": "2026-12-20T13:05+00:00",
+   "last_changed": "2026-12-20T13:07+00:00",
    "lat": 53.29820209359567,
    "listed": "2026-12-15",
    "location": "Newcastle, Co. Dublin",
@@ -3594,7 +3594,7 @@
    "opens": "2026-12-11T12:00+00:00",
    "provider": "Tuath Housing",
    "provider_key": "tuath",
-   "rent_from": 1421.42,
+   "rent_from": 1421.0,
    "rents": [
     {
      "homes": 1,
@@ -5467,7 +5467,7 @@
    "county": "Westmeath",
    "first_seen": "2026-12-20T13:05+00:00",
    "id": "portal:farran",
-   "last_changed": "2026-12-20T13:05+00:00",
+   "last_changed": "2026-12-20T13:07+00:00",
    "lat": 53.53117849658016,
    "listed": "2026-11-18",
    "location": "Mullingar, Co. Westmeath",
@@ -5477,7 +5477,7 @@
    "opens": "2026-11-20T12:00+00:00",
    "provider": "Tuath Housing",
    "provider_key": "tuath",
-   "rent_from": 1290.53,
+   "rent_from": 1290.0,
    "rents": [
     {
      "homes": 1,
@@ -7107,7 +7107,7 @@
    "county": "Dublin",
    "first_seen": "2026-12-20T13:05+00:00",
    "id": "portal:kill",
-   "last_changed": "2026-12-20T13:05+00:00",
+   "last_changed": "2026-12-20T13:07+00:00",
    "lat": 53.42737393346222,
    "listed": "2026-11-25",
    "location": "Hollystown, Co. Dublin",
@@ -7117,7 +7117,7 @@
    "opens": "2026-11-26T12:00+00:00",
    "provider": "Tuath Housing",
    "provider_key": "tuath",
-   "rent_from": 1268.79,
+   "rent_from": 1268.0,
    "rents": [
     {
      "homes": 1,
@@ -7381,7 +7381,7 @@
    "county": "Dublin",
    "first_seen": "2026-12-20T13:05+00:00",
    "id": "portal:kilter",
-   "last_changed": "2026-12-20T13:05+00:00",
+   "last_changed": "2026-12-20T13:07+00:00",
    "lat": 53.240724494232815,
    "listed": "2026-11-16",
    "location": "Kilternan, Co. Dublin",
@@ -7391,7 +7391,7 @@
    "opens": "2026-11-16T12:00+00:00",
    "provider": "Tuath Housing",
    "provider_key": "tuath",
-   "rent_from": 1474.74,
+   "rent_from": 1474.0,
    "rents": [
     {
      "homes": 2,
@@ -8519,7 +8519,7 @@
    "county": "Dublin",
    "first_seen": "2026-12-20T13:05+00:00",
    "id": "portal:par",
-   "last_changed": "2026-12-20T13:05+00:00",
+   "last_changed": "2026-12-20T13:07+00:00",
    "lat": 53.403170944939895,
    "listed": "2026-11-18",
    "location": "Dublin 13, Co. Dublin",
@@ -8529,7 +8529,7 @@
    "opens": "2026-11-18T12:00+00:00",
    "provider": "Clúid Housing",
    "provider_key": "cluid",
-   "rent_from": 1477.0,
+   "rent_from": 1447.0,
    "rents": [
     {
      "homes": 1,
@@ -8718,7 +8718,7 @@
    "county": "Dublin",
    "first_seen": "2026-12-20T13:05+00:00",
    "id": "portal:parklandsparade3",
-   "last_changed": "2026-12-20T13:05+00:00",
+   "last_changed": "2026-12-20T13:07+00:00",
    "lat": 53.28559295216242,
    "listed": "2026-12-07",
    "location": "Citywest, Co. Dublin",
@@ -8728,7 +8728,7 @@
    "opens": "2026-12-07T12:00+00:00",
    "provider": "Tuath Housing",
    "provider_key": "tuath",
-   "rent_from": 1346.59,
+   "rent_from": 1347.0,
    "rents": [
     {
      "homes": 1,
