@@ -48,6 +48,7 @@
   "cf4bccaca15a",
   "db8471367444",
   "e4b48ba752cf",
+  "e4e70f0d6de2",
   "f02387a74a45",
   "f17dacce373c"
  ],
@@ -6342,6 +6343,7 @@
    "opens": "2026-12-15T12:00+00:00",
    "provider": "Tuath Housing",
    "provider_key": "tuath",
+   "reminded": true,
    "rent_from": 1095.0,
    "rents": [
     {
