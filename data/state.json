@@ -5,7 +5,7 @@
    "issue": null
   },
   "cluid": {
-   "fails": 1,
+   "fails": 0,
    "issue": null
   },
   "lda": {
@@ -38,12 +38,15 @@
  "news_seen": [
   "01958f756c82",
   "08e48f98fb53",
+  "1371fe6973eb",
+  "20d22808f8d7",
   "3badcc9b1e67",
   "4c45dc8a21fd",
   "657e2cf73f5b",
   "716c9f5e6770",
   "7c1934978baf",
   "7f33f24eb1df",
+  "8fac3cc406b2",
   "9ce810e534f6",
   "bf22883dd641",
   "cf4bccaca15a",
@@ -9202,6 +9205,7 @@
    "opens": "2026-12-16T12:00+00:00",
    "provider": "Tuath Housing",
    "provider_key": "tuath",
+   "reminded": true,
    "rent_from": 1612.31,
    "rents": [
     {
