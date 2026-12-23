@@ -43,6 +43,7 @@
   "093be4909316",
   "0e6f6139f04d",
   "1371fe6973eb",
+  "1c10de881046",
   "20d22808f8d7",
   "2941289a57a9",
   "2b5f845af1a0",
@@ -61,12 +62,14 @@
   "716c9f5e6770",
   "7250122ae8a0",
   "74a288fb8dc7",
+  "77180e0e74b0",
   "7a585e48387a",
   "7c1934978baf",
   "7ea8c12edbca",
   "7f33f24eb1df",
   "8fac3cc406b2",
   "9164ae193c46",
+  "971efed60136",
   "9ce810e534f6",
   "a8de645ad2e1",
   "affcb297d72f",
@@ -9212,7 +9215,7 @@
    "avoid_hits": [],
    "bedrooms": "2 Bed",
    "ber": "A2",
-   "closes": "2026-12-23T14:00+00:00",
+   "closes": "2026-12-23T12:00+00:00",
    "commute": {
     "approx_location": false,
     "line": "Northern Commuter",
@@ -9225,7 +9228,7 @@
    "first_seen": "2026-12-20T13:05+00:00",
    "id": "portal:semp",
    "issue": 1,
-   "last_changed": "2026-12-20T13:05+00:00",
+   "last_changed": "2026-12-23T19:30+00:00",
    "lat": 53.48138269239042,
    "listed": "2026-12-16",
    "location": "Donabate, Co. Dublin",
@@ -9236,7 +9239,7 @@
    "provider": "Tuath Housing",
    "provider_key": "tuath",
    "reminded": true,
-   "rent_from": 1612.31,
+   "rent_from": 1612.0,
    "rents": [
     {
      "homes": 1,
@@ -9245,7 +9248,7 @@
     }
    ],
    "source": "portal",
-   "status": "open",
+   "status": "closed",
    "units": 1,
    "url": "https://newstarterhomes.ie/rent/semp/"
   },
