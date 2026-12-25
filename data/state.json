@@ -5,7 +5,7 @@
    "issue": null
   },
   "cluid": {
-   "fails": 1,
+   "fails": 0,
    "issue": null
   },
   "lda": {
@@ -34,7 +34,7 @@
   }
  },
  "initialised": true,
- "last_full": "2026-12-24",
+ "last_full": "2026-12-25",
  "news_seen": [
   "01958f756c82",
   "039f85b7c1d7",
@@ -58,6 +58,7 @@
   "4f02019fda75",
   "553330dd03c9",
   "5f0f4ca32100",
+  "5f90be31df06",
   "657e2cf73f5b",
   "6a0746692ca7",
   "6e7fdd9842ec",
