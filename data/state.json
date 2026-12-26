@@ -5,7 +5,7 @@
    "issue": null
   },
   "cluid": {
-   "fails": 0,
+   "fails": 1,
    "issue": null
   },
   "lda": {
@@ -57,6 +57,7 @@
   "4c45dc8a21fd",
   "4f02019fda75",
   "553330dd03c9",
+  "5b9ed83c3b6a",
   "5f0f4ca32100",
   "5f90be31df06",
   "657e2cf73f5b",
@@ -81,6 +82,7 @@
   "be1536ae40d1",
   "bf22883dd641",
   "c10610d8fc87",
+  "cbae2770a1d4",
   "cf4bccaca15a",
   "db8471367444",
   "e3df0c1bc877",
